@@ -1,0 +1,38 @@
+<svg viewBox="0 0 320 80" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="botGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#F5A623;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#D4AC0D;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="eyeGlow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#F7DC6F;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#F4D03F;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Robot head -->
+  <g transform="translate(10,10)">
+    <!-- Main head -->
+    <rect x="8" y="15" width="44" height="40" rx="12" fill="url(#botGradient)"/>
+    <!-- Antenna with lightning -->
+    <rect x="27" y="10" width="6" height="8" rx="3" fill="url(#botGradient)"/>
+    <path d="M30 5 L35 2 L33 2 L37 0 L31 0 L26 3 L28 3 Z" fill="#FFD700"/>
+    
+    <!-- Eyes -->
+    <circle cx="20" cy="30" r="6" fill="#ffffff"/>
+    <circle cx="40" cy="30" r="6" fill="#ffffff"/>
+    <circle cx="20" cy="30" r="3" fill="url(#eyeGlow)"/>
+    <circle cx="40" cy="30" r="3" fill="url(#eyeGlow)"/>
+    
+    <!-- Smile -->
+    <path d="M18 42 Q30 50 42 42" stroke="#ffffff" stroke-width="3" fill="none" stroke-linecap="round"/>
+    
+    <!-- Cheek highlights -->
+    <circle cx="12" cy="38" r="2" fill="#ffffff" opacity="0.4"/>
+    <circle cx="48" cy="38" r="2" fill="#ffffff" opacity="0.4"/>
+  </g>
+  
+  <!-- Wordmark -->
+  <text x="80" y="38" font-family="Nunito, Arial, sans-serif" font-size="26" font-weight="800" fill="url(#botGradient)">AmpBot</text>
+  <text x="80" y="55" font-family="Nunito, Arial, sans-serif" font-size="12" font-weight="400" fill="#6b7280" letter-spacing="1px">AMPLIFY YOUR TEAM WITH AI</text>
+</svg>

@@ -1,0 +1,17 @@
+<svg viewBox="0 0 250 60" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="textGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#F5A623;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#D4AC0D;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <text x="10" y="35" font-family="Nunito, Arial, sans-serif" font-size="32" font-weight="800" fill="url(#textGradient)">AmpBot</text>
+  <text x="10" y="50" font-family="Nunito, Arial, sans-serif" font-size="12" font-weight="400" fill="#6b7280" letter-spacing="1px">AMPLIFY YOUR TEAM WITH AI</text>
+  
+  <!-- Small robot element -->
+  <circle cx="220" cy="25" r="8" fill="url(#textGradient)"/>
+  <circle cx="217" cy="22" r="2" fill="#ffffff"/>
+  <circle cx="223" cy="22" r="2" fill="#ffffff"/>
+  <path d="M215 28 Q220 32 225 28" stroke="#ffffff" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+</svg>
