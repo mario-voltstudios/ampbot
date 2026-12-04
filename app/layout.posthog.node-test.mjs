@@ -5,7 +5,7 @@ import test from "node:test";
 const layout = readFileSync(new URL("./layout.tsx", import.meta.url), "utf8");
 
 const INIT =
-  'posthog.init("phc_LJWZz9uB1AvuD3xqw4dqrtQA9NJMkDLxbznYaKKNC3z",{api_host:"https://us.i.posthog.com",person_profiles:"identified_only"})';
+  'posthog.init("phc_LJWZz9uB1AvuD3xqw4dqrtQA9NJMkDLxbznYaKKNC3z",{api_host:"https://us.i.posthog.com",person_profiles:"identified_only",session_recording:{maskAllInputs:true}})';
 
 test("PostHog se carga una sola vez en el layout raíz", () => {
   assert.equal((layout.match(/id="posthog"/g) ?? []).length, 1);
